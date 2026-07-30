@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: slimweights
+Version: 1.0.0
+Summary: Model Compression Toolkit — Compress AI models without losing quality. Runs on any PC/laptop.
+Author: SlimWeights
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.8
+Requires-Dist: typer>=0.9.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: psutil>=5.9.0
+Provides-Extra: download
+Requires-Dist: huggingface_hub>=0.20.0; extra == "download"
+Provides-Extra: all
+Requires-Dist: huggingface_hub>=0.20.0; extra == "all"
+Requires-Dist: torch>=2.0.0; extra == "all"
+Dynamic: author
+Dynamic: classifier
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

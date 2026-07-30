@@ -1,0 +1,13 @@
+# SlimWeights — Model Compression Toolkit
+# Core
+typer>=0.9.0
+rich>=13.0.0
+psutil>=5.9.0
+
+# Download (optional)
+# huggingface_hub>=0.20.0
+
+# Quantization backends (install separately):
+# llama.cpp — https://github.com/ggerganov/llama.cpp
+# AutoGPTQ — pip install auto-gptq
+# bitsandbytes — pip install bitsandbytes
